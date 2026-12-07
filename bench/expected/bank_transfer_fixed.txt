@@ -1,0 +1,3 @@
+# control: locks taken in account id order
+small none
+full none

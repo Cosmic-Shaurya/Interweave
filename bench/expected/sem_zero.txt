@@ -1,0 +1,3 @@
+# both workers wait on a semaphore that starts at 0
+small semaphore_deadlock|1:s0:-|2:s0:-
+full semaphore_deadlock|1:s0:-|2:s0:-

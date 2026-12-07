@@ -1,0 +1,3 @@
+# the waiter t1 sleeps on c0 still holding outer (m0); the signaller t2 waits for m0
+small lost_signal:nested_monitor|1:c0:m0|2:m0:-
+full lost_signal:nested_monitor|1:c0:m0|2:m0:-

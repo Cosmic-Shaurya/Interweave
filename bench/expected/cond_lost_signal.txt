@@ -1,0 +1,3 @@
+# the signal comes before the wait; t1 sleeps on c0 forever
+small lost_signal|1:c0:-
+full lost_signal|1:c0:-

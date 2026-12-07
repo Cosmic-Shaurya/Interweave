@@ -1,0 +1,6 @@
+# hand-written deadlocking schedule (prefix; the scripted fallback finishes the run)
+program dining_naive_2_small
+seed 0
+choices 0 0 0 0 1
+kernel_choices fifo
+finding deadlock lock_cycle|0:m1:m0|1:m0:m1

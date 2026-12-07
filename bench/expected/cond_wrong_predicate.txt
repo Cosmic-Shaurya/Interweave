@@ -1,0 +1,10 @@
+# exactly one 0->1 signal can be missing per wake-up; one consumer (small) or one or two (full) sleep
+# forever with items left; full: iw_main waits to join the lowest unfinished consumer
+small lost_signal|1:c0:-
+small lost_signal|2:c0:-
+full lost_signal|0:t1:-|1:c0:-
+full lost_signal|0:t2:-|2:c0:-
+full lost_signal|0:t3:-|3:c0:-
+full lost_signal|0:t1:-|1:c0:-|2:c0:-
+full lost_signal|0:t1:-|1:c0:-|3:c0:-
+full lost_signal|0:t2:-|2:c0:-|3:c0:-

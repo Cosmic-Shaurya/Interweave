@@ -1,0 +1,6 @@
+# hand-written deadlocking schedule (prefix; the scripted fallback finishes the run)
+program cond_nested_monitor
+seed 0
+choices 0 0 0 0 0 1 1 1
+kernel_choices fifo
+finding deadlock lost_signal:nested_monitor|1:c0:m0|2:m0:-

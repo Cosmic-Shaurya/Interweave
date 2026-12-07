@@ -1,0 +1,3 @@
+# known deadlocks: every philosopher holds its left fork and waits for its right fork
+small lock_cycle|0:m1:m0|1:m2:m1|2:m0:m2
+full lock_cycle|0:t1:-|1:m1:m0|2:m2:m1|3:m0:m2

@@ -1,0 +1,3 @@
+# control
+small none
+full none

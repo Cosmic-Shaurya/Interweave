@@ -1,0 +1,6 @@
+# hand-written deadlocking schedule (prefix; the scripted fallback finishes the run)
+program lock_inversion_2_small
+seed 0
+choices 0 0 0 0 1 2
+kernel_choices fifo
+finding deadlock lock_cycle|1:m1:m0|2:m0:m1

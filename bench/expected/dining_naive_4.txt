@@ -1,0 +1,4 @@
+# known deadlocks: every philosopher holds its left fork and waits for its right fork
+# the small variant has 4 threads, so it is not in the brute-force set
+small lock_cycle|0:m1:m0|1:m2:m1|2:m3:m2|3:m0:m3
+full lock_cycle|0:t1:-|1:m1:m0|2:m2:m1|3:m3:m2|4:m0:m3

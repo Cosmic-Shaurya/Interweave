@@ -1,0 +1,6 @@
+# hand-written deadlocking schedule (prefix; the scripted fallback finishes the run)
+program cond_lost_signal_small
+seed 0
+choices 0 0 0 0 2 2 2 2
+kernel_choices fifo
+finding deadlock lost_signal|1:c0:-

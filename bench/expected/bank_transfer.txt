@@ -1,0 +1,7 @@
+# known deadlocks of bank_transfer with the default --rand-seed 0
+# small: t0 moves 0->1 and t1 moves 1->0
+small lock_cycle|0:m1:m0|1:m0:m1
+# full: draws give t1 1->2,1->2; t2 1->0,0->2; t3 1->2,2->0; only t2's 0->2 and t3's 2->0 form a cycle;
+# t1 has either finished or holds m1 waiting for m2
+full lock_cycle|0:t2:-|2:m2:m0|3:m0:m2
+full lock_cycle|0:t1:-|1:m2:m1|2:m2:m0|3:m0:m2

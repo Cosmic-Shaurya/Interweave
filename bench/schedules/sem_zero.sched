@@ -1,0 +1,6 @@
+# hand-written deadlocking schedule (prefix; the scripted fallback finishes the run)
+program sem_zero
+seed 0
+choices 0
+kernel_choices fifo
+finding deadlock semaphore_deadlock|1:s0:-|2:s0:-
